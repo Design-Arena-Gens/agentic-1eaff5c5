@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji"; background: #0b0b10; color: #e8eaf1; }
+button { cursor: pointer; }
+.container { max-width: 980px; margin: 0 auto; padding: 24px; }
+.card { background: #121420; border: 1px solid #22243a; border-radius: 12px; padding: 16px; }
+.input { width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid #2a2d4a; background: #0e1020; color: #e8eaf1; }
+.label { color: #aab0d0; font-size: 14px; margin-bottom: 8px; display: block; }
+.row { display: flex; gap: 12px; align-items: center; }
+.primary { background: linear-gradient(135deg, #6b8cff, #8a5cff); color: white; border: none; padding: 10px 16px; border-radius: 10px; }
+.secondary { background: #1a1d34; color: #c8cde8; border: 1px solid #2a2d4a; padding: 10px 16px; border-radius: 10px; }
+.small { font-size: 12px; color: #9aa0bf; }
+.badge { display: inline-block; background: #1e2340; color: #b8c0ff; padding: 4px 8px; border-radius: 8px; font-size: 12px; border: 1px solid #2a2d4a; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 900px){ .grid { grid-template-columns: 1fr; } }
+hr { border: none; border-top: 1px solid #232649; margin: 16px 0; }
+pre { white-space: pre-wrap; word-wrap: break-word; background: #0f1226; border: 1px solid #232649; padding: 12px; border-radius: 8px; }
